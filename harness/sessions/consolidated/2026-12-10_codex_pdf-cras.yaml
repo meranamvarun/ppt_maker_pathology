@@ -1,0 +1,29 @@
+# Harness session retro (schema 1), written by `harness.py retro`. See harness/README.md.
+schema: 1
+primary_researcher: "TO CONFIRM"
+session_id: "pdf-crash-fix-20261210"
+tool: "codex"
+date: "2026-12-10"
+branch: "main"
+task_type: "tooling"
+task: "Replace PowerShell Windows PDF rendering"
+outcome: "partial"
+urgent: false
+metrics:
+  source: "none"
+  total: null
+quality:
+  self_score: 3
+  user_score: null
+  user_note: ""
+  corrections: 0
+  rework: 0
+  checks: "Page selection simulated; dependencies unavailable for real PDF test"
+waste: "none"
+lessons:
+  - tag: "quality"
+    rule: "Isolate native PDF rendering from PowerShell"
+    evidence: "Prior PowerShell process experienced an unexplained access violation"
+rules_helped: ["Q1"]
+rules_missed: []
+handoff: "Install Python dependencies and verify real PDF rendering"

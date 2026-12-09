@@ -1,0 +1,29 @@
+# Harness session retro (schema 1), written by `harness.py retro`. See harness/README.md.
+schema: 1
+primary_researcher: "TO CONFIRM"
+session_id: "powerpoint-fallback-20261210"
+tool: "codex"
+date: "2026-12-10"
+branch: "main"
+task_type: "tooling"
+task: "Enable user-authorized native PowerPoint fallback"
+outcome: "completed"
+urgent: false
+metrics:
+  source: "none"
+  total: null
+quality:
+  self_score: 4
+  user_score: null
+  user_note: ""
+  corrections: 0
+  rework: 0
+  checks: "PowerPoint 16 COM activation; editable PPTX saved and reopened; PNG export visually inspected; harness sync and check passed"
+waste: "none"
+lessons:
+  - tag: "completion"
+    rule: "Validate dependencies in target environment"
+    evidence: "Artifact runtime unavailable; authorized PowerPoint fallback passed editable export and render checks"
+rules_helped: ["T2", "Q2", "C1"]
+rules_missed: []
+handoff: "Artifact runtime remains unavailable; use verified native PowerPoint fallback"

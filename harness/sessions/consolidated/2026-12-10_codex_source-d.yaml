@@ -1,0 +1,29 @@
+# Harness session retro (schema 1), written by `harness.py retro`. See harness/README.md.
+schema: 1
+primary_researcher: "TO CONFIRM"
+session_id: "source-data-folder-20261210"
+tool: "codex"
+date: "2026-12-10"
+branch: "main"
+task_type: "tooling"
+task: "Create private source data folder"
+outcome: "completed"
+urgent: false
+metrics:
+  source: "none"
+  total: null
+quality:
+  self_score: 4
+  user_score: null
+  user_note: ""
+  corrections: 0
+  rework: 0
+  checks: "Git ignore verified"
+waste: "none"
+lessons:
+  - tag: "quality"
+    rule: "Keep source materials out of tracked files"
+    evidence: "Source folder contents are ignored"
+rules_helped: ["Q1"]
+rules_missed: []
+handoff: "none"

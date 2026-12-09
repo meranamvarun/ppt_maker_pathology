@@ -1,0 +1,3 @@
+#!/bin/sh
+# Researcher identity is unconfirmed; do not add an attribution automatically.
+exit 0
